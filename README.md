@@ -1,5 +1,16 @@
-Microsoft Windows [Version 10.0.26100.6584]
-(c) Microsoft Corporation. All rights reserved.
+#  Shop Management System (Python + SQLite)
+
+# Overview
+Ye ek **Command Line Based Shop Management System** hai jo Python aur SQLite database ka use karta hai.  
+Is project ka main purpose ek simple **shop application** banana hai jisme **Admin aur Customer dono role** hote hain.  
+
+- Admin→ Products ko add, update, remove aur display kar sakta hai.  
+- Customer→ Products dekh sakta hai, unhe cart me add kar sakta hai aur apna cart view kar sakta hai.  
+
+---
+
+ 📂 Project Structure And Output
+
 
 C:\Users\Yogesh Borse\Desktop\Amezon>py Amezonshop.py
 
